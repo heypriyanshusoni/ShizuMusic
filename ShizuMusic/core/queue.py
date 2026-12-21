@@ -1,5 +1,5 @@
 # ═══════════════════════════════════════════════════════════════
-#                     🎵 SHIZUMUSIC
+#                     🎵 EUMUSIC
 #
 #                   © 2026 BAD MUNDA
 #
@@ -27,7 +27,7 @@ def add_to_queue(chat_id: int, song: dict) -> int:
     queue.append(song)
     if len(queue) > 1:
         try:
-            from ShizuMusic.utils.youtube import schedule_queue_download
+            from EuMusic.utils.youtube import schedule_queue_download
             schedule_queue_download(song)
         except RuntimeError:
             pass
