@@ -1,5 +1,5 @@
 # ═══════════════════════════════════════════════════════════════
-#                     🎵 SHIZUMUSIC
+#                     🎵 EUMUSIC
 #
 #                   © 2026 BAD MUNDA
 #
@@ -13,11 +13,11 @@
 # ═══════════════════════════════════════════════════════════════
 import re
 
-from ShizuMusic import LOGGER, bot
-from ShizuMusic.utils.db import get_all_channel_links
-from ShizuMusic.utils.language import chat_strings
+from EuMusic import LOGGER, bot
+from EuMusic.utils.db import get_all_channel_links
+from EuMusic.utils.language import chat_strings
 from nextgram import rich_heading, rich_note, rich_send
-from ShizuMusic.utils.routes import group_channel, register_link, route
+from EuMusic.utils.routes import group_channel, register_link, route
 
 # every command that means "same as the normal one, but for the channel"
 CHANNEL_CMDS = {
