@@ -1,5 +1,5 @@
 # ═══════════════════════════════════════════════════════════════
-#                     🎵 SHIZUMUSIC
+#                     🎵 EUMUSIC
 #
 #                   © 2026 BAD MUNDA
 #
@@ -45,24 +45,24 @@ from ShizuMusic import (
     call_py,
 )
 
-from ShizuMusic.core.queue import (
+from EuMusic.core.queue import (
     remove_from_queue,
 )
 
-from ShizuMusic.strings import DEFAULT_LANG, get_string
-from ShizuMusic.utils.buttons import player_controls_kb, support_updates_pills
-from ShizuMusic.utils.db import is_thumbnail_enabled
+from EuMusic.strings import DEFAULT_LANG, get_string
+from EuMusic.utils.buttons import player_controls_kb, support_updates_pills
+from EuMusic.utils.db import is_thumbnail_enabled
 
-from ShizuMusic.utils.formatters import (
+from EuMusic.utils.formatters import (
     parse_dur,
     progress_bar,
     short,
 )
 
-from ShizuMusic.utils.language import chat_strings
-from ShizuMusic.utils.logs import logger_active
-from ShizuMusic.utils.routes import notify_chat, register_panel
-from ShizuMusic.utils.thumbnail import thumbnail_html
+from EuMusic.utils.language import chat_strings
+from EuMusic.utils.logs import logger_active
+from EuMusic.utils.routes import notify_chat, register_panel
+from EuMusic.utils.thumbnail import thumbnail_html
 
 from nextgram import (
     rich_edit,
@@ -302,7 +302,7 @@ async def play_song(
 
     if not is_video:
         try:
-            from ShizuMusic.modules.effects import maybe_apply_effects
+            from EuMusic.modules.effects import maybe_apply_effects
             media_path = await maybe_apply_effects(chat_id, media_path)
 
         except Exception as fx_err:
