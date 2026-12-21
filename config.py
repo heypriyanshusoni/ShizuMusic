@@ -16,7 +16,7 @@ OWNER_USER = (
     .lstrip("@").strip("/")
 )
 
-BOT_NAME         = os.getenv("BOT_NAME", "Shizu Music")
+BOT_NAME         = os.getenv("BOT_NAME", "Eu Music")
 def _tg_url(name: str, default: str) -> str:
     v = (os.getenv(name) or "").strip().strip('"').strip("'")
     if not v:
@@ -27,9 +27,9 @@ def _tg_url(name: str, default: str) -> str:
     return f"https://t.me/{v}" if v else default
 
 
-BOT_LINK         = _tg_url("BOT_LINK", "https://t.me/ShizuMusicBot")
+BOT_LINK         = _tg_url("BOT_LINK", "https://t.me/EuMusicRoBot")
 UPDATES_CHANNEL  = _tg_url("UPDATES_CHANNEL", "https://t.me/PBX_UPDATE")
-SUPPORT_GROUP    = _tg_url("SUPPORT_GROUP", "https://t.me/PBXCHATS")
+SUPPORT_GROUP    = _tg_url("SUPPORT_GROUP", "https://t.me/+vRkK_OqM4ChkZjVl")
 def _logger_target():
     value = os.getenv("LOGGER_ID", "0").strip()
     if not value:
@@ -43,7 +43,7 @@ def _logger_target():
 
 LOGGER_ID = _logger_target()
 PING_IMG_URL     = os.getenv("PING_IMG_URL", "https://files.catbox.moe/ddzvc0.jpg",)
-SESSION_NAME     = os.getenv("SESSION_NAME", "ShizuMusic")
+SESSION_NAME     = os.getenv("SESSION_NAME", "EuMusic")
 PORT             = int(os.getenv("PORT", 10000))
 
 API_URL   = (os.getenv("API_URL") or os.getenv("YT_API_URL") or "").strip().rstrip("/")
