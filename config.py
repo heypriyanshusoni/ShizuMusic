@@ -71,7 +71,7 @@ YT_STREAM_TIMEOUT = 900
 
 
 START_PHOTOS = [
-    "https://files.catbox.moe/jgt2vm.png",
+    "https://files.catbox.moe/3by4fs.png",
 ]
 
 PREMIUM_EMOJI = _env_bool("PREMIUM_EMOJI", True)
