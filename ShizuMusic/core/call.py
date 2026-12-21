@@ -1,5 +1,5 @@
 # ═══════════════════════════════════════════════════════════════
-#                     🎵 SHIZUMUSIC
+#                     🎵 EUMUSIC
 #
 #                   © 2026 BAD MUNDA
 #
@@ -22,10 +22,10 @@ from pytgcalls.types import (
     StreamEnded,
 )
 
-from ShizuMusic import LOGGER, bot, call_py
-from ShizuMusic.core.queue import clear_queue, peek_current, pop_current, queue_size
-from ShizuMusic.utils.helpers import delete_file
-from ShizuMusic.utils.language import chat_strings
+from EuMusic import LOGGER, bot, call_py
+from EuMusic.core.queue import clear_queue, peek_current, pop_current, queue_size
+from EuMusic.utils.helpers import delete_file
+from EuMusic.utils.language import chat_strings
 from nextgram import rich_esc, rich_heading, rich_kv_table, rich_note, rich_send
 
 
