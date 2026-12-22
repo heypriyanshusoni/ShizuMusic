@@ -13,9 +13,9 @@
 # ═══════════════════════════════════════════════════════════════
 import re
 
-from EuMusic import LOGGER, bot
-from EuMusic.utils.db import get_all_channel_links
-from EuMusic.utils.language import chat_strings
+from ShizuMusic import LOGGER, bot
+from ShizuMusic.utils.db import get_all_channel_links
+from ShizuMusic.utils.language import chat_strings
 from nextgram import rich_heading, rich_note, rich_send
 from EuMusic.utils.routes import group_channel, register_link, route
 
