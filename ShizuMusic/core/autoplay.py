@@ -1,5 +1,5 @@
 """
-EUMUSIC
+SHIZUMUSIC
 
 (c) 2026 BAD MUNDA
 
