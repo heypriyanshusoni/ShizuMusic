@@ -45,24 +45,24 @@ from ShizuMusic import (
     call_py,
 )
 
-from EuMusic.core.queue import (
+from ShizuMusic.core.queue import (
     remove_from_queue,
 )
 
-from EuMusic.strings import DEFAULT_LANG, get_string
-from EuMusic.utils.buttons import player_controls_kb, support_updates_pills
-from EuMusic.utils.db import is_thumbnail_enabled
+from ShizuMusic.strings import DEFAULT_LANG, get_string
+from ShizuMusic.utils.buttons import player_controls_kb, support_updates_pills
+from ShizuMusic.utils.db import is_thumbnail_enabled
 
-from EuMusic.utils.formatters import (
+from ShizuMusic.utils.formatters import (
     parse_dur,
     progress_bar,
     short,
 )
 
-from EuMusic.utils.language import chat_strings
-from EuMusic.utils.logs import logger_active
-from EuMusic.utils.routes import notify_chat, register_panel
-from EuMusic.utils.thumbnail import thumbnail_html
+from ShizuMusic.utils.language import chat_strings
+from ShizuMusic.utils.logs import logger_active
+from ShizuMusic.utils.routes import notify_chat, register_panel
+from ShizuMusic.utils.thumbnail import thumbnail_html
 
 from nextgram import (
     rich_edit,
